@@ -1,0 +1,336 @@
+@font-face {
+  font-family: "Amelaryas";
+  src: url("./fonts/Amelaryas.otf") format("opentype");
+  font-display: swap;
+}
+
+:root {
+  --border-color: lightgray;
+  --font-primary: "Avenir", Verdana;
+  --font-secondary: "Amelaryas", "Cormorant Garamond", Georgia, serif;
+  --text-color-primary: #cbc7bb;
+  --text-color-secondary: #84072b;
+  
+
+}
+
+body {
+    
+    cursor: url('../public/kursor.png') 25 23, auto;
+    width:100%;
+  font-family: var(--font-primary);
+  line-height: 1.6;
+  background-image: url('images/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+.carousel-image:hover{
+    cursor: auto;
+}
+
+.headeris {
+    padding:10px;
+    position: absolute;
+}
+
+
+.meniu {
+  padding-top: 60px;
+  padding-right: 4%;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align:end;
+/*  box-shadow: 0 2px 30px rgba(0, 0, 0, 0.1);*/
+  
+}
+
+.meniu .nav {
+  list-style: none;
+  padding: 0;
+}
+
+.meniu .nav-item {
+  display: inline-block;
+  
+}
+
+.meniu .nav-link {
+  color: var(--text-color-primary);
+  text-decoration: none;
+  padding: 5px 10px;
+  min-width: 80px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.meniu .nav-link.active-link{
+color: var(--text-color-secondary);}
+
+.meniu .nav-link:hover {
+  color: var(--text-color-secondary);
+}
+
+.turinys {
+  width:100%;
+  color: var(--text-color-primary);
+}
+
+.turinys h1{
+    color: var(--text-color-secondary);
+    font-family: var(--font-secondary);
+    font-size:125px;
+    letter-spacing: 8px;
+    padding-right: 48%;
+    padding-top:10px;
+    line-height: 0.5;
+}
+
+.turinys h2{
+    color: var(--text-color-primary);
+    font-family: var(--font-secondary);
+    font-size:50px;
+    letter-spacing: 8px;
+    padding-right: 20%;
+}
+
+.turinys .ivadas{
+    text-transform: uppercase;
+    font-size:16px;
+    padding-right: 25%;
+    line-height: 1.3;
+    letter-spacing: 3px;
+}
+
+.turinys .pradinis{
+    padding-left:8%;
+    padding-top: 120px;
+    text-align:end;
+}
+
+
+.carousel-container {
+    
+  text-transform: uppercase;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+
+.carousel-inner {
+  text-align: center;
+}
+
+.carousel-item {
+  display: flex;
+  justify-content: center;
+}
+
+.carousel-image {
+  transition: transform 0.3s ease;
+  object-fit: contain;
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+  min-width: 500px;
+}
+
+.carousel-image:hover {
+  transform: scale(1.5);
+}
+.carousel-control-prev,
+.carousel-control-next {
+  position: absolute;
+  top: 300px;
+  transform: translateY(-50%);
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.carousel-control-prev {
+    top:47%;
+  left: 27%;
+}
+.carousel-control-next {
+    top:47%;
+  right: 27%;
+}
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  background-color: #84072b;
+}
+.carousel-control-prev i,
+.carousel-control-next i {
+  font-size: 24px;
+}
+
+.api{
+    padding-left:20%;
+    padding-top:60px;
+}
+
+.apie {
+    display: flex;
+}
+
+.apie h1{
+    font-size:15px;
+    color: var(--text-color-secondary);
+    font-family: var(--font-primary);
+    letter-spacing: 0.5px;
+    line-height:1;
+}
+
+.apie p {
+padding-left:7%;
+padding-right:2%;
+}
+
+.apie img {
+    object-fit: contain;
+    padding-right:6%;
+}
+
+
+@media (max-width: 768px) {
+    
+    .api{
+        display: flex;
+        justify-content: center;
+    }
+    
+    .apie {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding:2%;
+    }
+
+    .apie img {
+        padding-top:8px;
+        width: 150px;
+        margin-top: 10px;
+    }
+    
+    .carousel-container {
+        transform: scale(0.8);
+    }
+    
+    .carousel-inner {
+        padding-top:40px;
+        
+    }
+
+    .turinys h1{
+        
+        font-size:100px;
+        letter-spacing: 8px;
+        padding-left: 2%;
+        padding-top:60px;
+        line-height: 0.5;
+        
+    }
+    
+    .turinys h2{
+        font-size:30px;
+        letter-spacing: 7px;
+        
+    }
+    
+    .turinys .ivadas{
+        font-size:14px;
+        text-align:center;
+        padding-left: 21%;
+        line-height: 1.3;
+        letter-spacing: 3px;
+    }
+    
+    
+    .carousel-control-prev {
+        top:50%;
+      left: 9%;
+    }
+
+    .carousel-control-next {
+        top:50%;
+      right: 9%;
+    }
+}
+
+
+
+
+
+/* ---- additions: language, CTA, portfolio, contact ---- */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.kalba, .kopijuoti, .cta { font: inherit; letter-spacing: 2px; text-transform: uppercase; }
+.kalba { background: none; border: 1px solid var(--text-color-primary); color: var(--text-color-primary); padding: 2px 10px; margin-left: 10px; cursor: pointer; transition: all .3s ease; }
+.kalba:hover, .kalba:focus-visible { border-color: var(--text-color-secondary); color: var(--text-color-secondary); }
+@media (max-width: 768px) { .kalba { color: #333; border-color: #333; margin: 0; } }
+
+.cta { display: inline-block; margin-top: 8px; padding: 10px 22px; border: 1px solid var(--text-color-primary); color: var(--text-color-primary); text-decoration: none; font-size: 14px; transition: all .3s ease; }
+.cta:hover, .cta:focus-visible { background: var(--text-color-secondary); border-color: var(--text-color-secondary); }
+.turinys .pradinis .cta { margin-right: 25%; }
+.apie-cta { margin-left: 7%; }
+.turinys a:focus-visible, .turinys button:focus-visible, .kalba:focus-visible { outline: 2px solid var(--text-color-primary); outline-offset: 3px; }
+
+.darbai, .kontaktai { padding: 0 8% 80px; }
+.turinys .darbai .api, .turinys .kontaktai .api { padding-left: 0; }
+.sekcijos { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 40px; }
+.sekcijos a { color: var(--text-color-primary); text-decoration: none; border: 1px solid var(--border-color); border-radius: 999px; padding: 4px 16px; transition: all .3s ease; }
+.sekcijos a:hover { border-color: var(--text-color-secondary); color: var(--text-color-secondary); }
+.turinys .sekcija h2 { font-size: 34px; letter-spacing: 5px; line-height: 1.25; padding: 0; margin: 70px 0 30px; scroll-margin-top: 20px; }
+.sekcija-tekstas { margin: 0 0 28px; line-height: 1.5; opacity: .8; }
+
+.frame { width: 100%; border: 0; background: rgba(0,0,0,.35); }
+.frame.vert { aspect-ratio: 9 / 16; }
+.frame.wide { aspect-ratio: 16 / 9; }
+.frame.soon { display: flex; align-items: center; justify-content: center; border: 1px dashed var(--border-color); letter-spacing: 3px; text-transform: uppercase; font-size: 13px; }
+.ads-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+.ads-grid figure, .video-grid figure { margin: 0; padding: 0; }
+.ads-grid iframe, .video-grid iframe { display: block; width: 100%; }
+.ads-grid figcaption, .video-grid figcaption { padding-top: 14px; line-height: 1.4; }
+.ads-grid, .video-grid { row-gap: 40px; }
+
+.video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 24px; }
+.design-grid { columns: 3 260px; column-gap: 20px; }
+.design-grid figure { margin: 0 0 20px; break-inside: avoid; }
+.design-grid img { width: 100%; height: auto; display: block; }
+.design-grid figcaption { text-align: center; }
+@media (max-width: 768px) {
+  .darbai, .kontaktai { padding: 0 6% 60px; }
+  .ads-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding-bottom: 8px; }
+  .ads-grid .frame { flex: 0 0 70%; scroll-snap-align: center; }
+  .video-grid { grid-template-columns: 1fr; }
+  .turinys .sekcija h2 { font-size: 26px; }
+  .turinys .pradinis .cta { margin-right: 0; }
+  .apie-cta { margin: 16px 0 0; }
+}
+
+.kontaktai { padding-top: 70px; }
+.kontaktai-turinys { display: flex; align-items: center; gap: 60px; }
+.kontaktai-turinys > div { flex: 1 1 50%; }
+.kontaktai-turinys img { flex: 0 1 380px; width: 100%; max-width: 380px; height: auto; }
+@media (min-width: 769px) {
+  .kontaktai-turinys img { align-self: end; }
+}
+.kontaktai p { margin-top: 0; }
+.el-pastas { display: block; font-family: var(--font-secondary); font-size: clamp(16px, 2.5vw, 24px); letter-spacing: 2px; color: var(--text-color-secondary); text-decoration: none; margin: 24px 0 34px; word-break: break-all; transition: color .3s ease; }
+.el-pastas:hover { color: var(--text-color-primary); }
+.kopijuoti { background: none; border: 1px solid var(--border-color); color: var(--text-color-primary); padding: 6px 16px; font-size: 13px; cursor: pointer; }
+.nuorodos { list-style: none; padding: 0; margin: 40px 0 0; display: flex; gap: 24px; flex-wrap: wrap; }
+.nuorodos a { color: var(--text-color-primary); letter-spacing: 2px; }
+.nuorodos a:hover { color: var(--text-color-secondary); }
+@media (max-width: 768px) { .kontaktai { margin-left: 0; } }
