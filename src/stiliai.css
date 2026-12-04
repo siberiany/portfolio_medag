@@ -339,8 +339,11 @@ html { scroll-behavior: smooth; }
   .darbai, .kontaktai { padding: 0 6% 60px; }
   .ads-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding-bottom: 8px; }
   .ads-grid > * { flex: 0 0 70%; scroll-snap-align: center; }
-  .video-grid { grid-template-columns: 1fr; }
+  .design-grid { column-count: 2; column-width: auto; column-gap: 12px; }
+  .video-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
   .kalba { color: #333; border-color: #333; margin: 0; }
   .apie-cta { margin: 16px 0 0; }
   .kontaktai { margin-left: 0; }
+  .turinys .kontaktai .api { justify-content: flex-start; margin-left: 16px; }
+  .kontaktai-turinys img { width: 50%; max-width: 190px; height: auto; margin-left: 16px; }
 }
