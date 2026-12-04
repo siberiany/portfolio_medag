@@ -326,16 +326,16 @@ html { scroll-behavior: smooth; }
   body { overflow-x: hidden; }
   .turinys h1 { font-size: clamp(38px, 12vw, 64px); letter-spacing: 3px; line-height: 1.1; padding: 0 0 0 3px; text-align: center; }
   .turinys h2 { font-size: clamp(20px, 6vw, 30px); letter-spacing: 3px; line-height: 1.2; padding: 0 0 0 3px; text-align: center; }
+  .turinys h2.api, .turinys .darbai h2.api, .turinys .kontaktai h2.api { padding-top: 130px; }
   .turinys .ivadas { font-size: 14px; letter-spacing: 2px; padding: 0 0 0 2px; text-align: center; }
   .turinys .pradinis { padding: 70px 6% 0; text-align: center; }
   .turinys .pradinis .cta { margin-right: 0; }
-  .turinys .sekcija h2 { text-align: left; font-size: 26px; letter-spacing: 3px; }
+  .turinys .sekcija h2 { text-align: left; font-size: 20px; letter-spacing: 3px; }
   .sekcija-tekstas { text-align: left; }
   .sekcijos a { padding: 8px 16px; }
   .cta, .kopijuoti { padding: 12px 22px; }
   .frame, .design-grid img { max-width: 100%; }
   .kontaktai { padding: 0 6% 60px; }
-  .darbai { padding-top: 40px; }
   .ads-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; overflow: visible; padding-bottom: 8px; }
   .ads-grid figcaption { font-size: 12px; padding-top: 8px; }
   .design-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; align-items: center; }
@@ -343,9 +343,15 @@ html { scroll-behavior: smooth; }
   .video-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
   .kalba { color: #333; border-color: #333; margin: 0; }
   .apie-cta { margin: 16px 0 0; }
-  .kontaktai { margin-left: 0; }
-  .turinys .kontaktai .api { justify-content: flex-start; margin-left: 16px; }
-  .kontaktai-turinys img { width: 50%; max-width: 190px; height: auto; margin-left: 16px; }
+  .kontaktai { text-align: center; }
+  .kontaktai-turinys { display: grid; grid-template-columns: 1fr; gap: 18px; justify-items: center; }
+  .kontaktai-turinys > div { display: contents; }
+  .turinys .kontaktai h2.api { order: 1; justify-content: center; margin: 0; }
+  .kontaktai p { order: 2; margin: 0; max-width: 100%; }
+  .kontaktai-turinys img { order: 3; width: 55%; max-width: 200px; height: auto; margin: 6px 0; }
+  .el-pastas { order: 4; margin: 0; }
+  .kopijuoti { order: 5; }
+  .nuorodos { order: 6; justify-content: center; margin: 10px 0 0; }
 }
 
 html, body { overflow-x: hidden; }
