@@ -336,7 +336,7 @@ html { scroll-behavior: smooth; }
   .turinys .pradinis { padding: 70px 6% 0; text-align: center; }
   .turinys .pradinis .cta { margin-right: 0; }
   .turinys .sekcija h2 { text-align: right; font-size: 26px; letter-spacing: 3px; }
-  .sekcija-tekstas { text-align: right; }
+  .sekcija-tekstas { text-align: left; }
   .sekcijos a { padding: 8px 16px; }
   .cta, .kopijuoti { padding: 12px 22px; }
   .frame, .design-grid img { max-width: 100%; }
