@@ -347,6 +347,7 @@ html { scroll-behavior: smooth; }
   .kalba { color: #333; border-color: #333; margin: 0; }
   .apie-cta { margin: 16px 0 0; }
   .apie img { order: -1; width: 154px; max-width: 70%; height: auto; padding: 0; margin: 10px 0 20px; }
+  .apie p { padding: 0 6%; }
   .kontaktai { text-align: center; }
   .kontaktai-turinys { display: grid; grid-template-columns: 1fr; gap: 18px; justify-items: center; }
   .kontaktai-turinys > div { display: contents; }
