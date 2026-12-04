@@ -337,8 +337,8 @@ html { scroll-behavior: smooth; }
   .cta, .kopijuoti { padding: 12px 22px; }
   .frame, .design-grid img { max-width: 100%; }
   .darbai, .kontaktai { padding: 0 6% 60px; }
-  .ads-grid { grid-template-columns: repeat(3, 1fr); gap: 14px; padding-bottom: 8px; }
-  .ads-grid > * { flex: 0 0 70%; scroll-snap-align: center; }
+  .ads-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; overflow: visible; padding-bottom: 8px; }
+  .ads-grid figcaption { font-size: 12px; padding-top: 8px; }
   .design-grid { column-count: 2; column-width: auto; column-gap: 12px; }
   .video-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
   .kalba { color: #333; border-color: #333; margin: 0; }
