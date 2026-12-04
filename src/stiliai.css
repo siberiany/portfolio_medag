@@ -316,7 +316,10 @@ html { scroll-behavior: smooth; }
 .kontaktai p { margin-top: 0; }
 
 @media (min-width: 769px) {
-.kontaktai-turinys img { align-self: end; }}
+  .turinys .pradinis h1 { font-size: clamp(56px, 9vw, 125px); letter-spacing: clamp(3px, 0.6vw, 8px); }
+  .turinys .pradinis h2 { font-size: clamp(28px, 3.6vw, 50px); letter-spacing: clamp(3px, 0.6vw, 8px); }
+  .kontaktai-turinys img { align-self: end; }
+}
 
 .el-pastas { display: block; font-family: var(--font-secondary); font-size: clamp(16px, 2.5vw, 24px); letter-spacing: 2px; color: var(--text-color-secondary); text-decoration: none; margin: 24px 0 34px; word-break: break-all; transition: color .3s ease; }
 .el-pastas:hover { color: var(--text-color-primary); }
