@@ -315,12 +315,6 @@ html { scroll-behavior: smooth; }
 .kontaktai-turinys img { flex: 0 1 380px; width: 100%; max-width: 380px; height: auto; }
 .kontaktai p { margin-top: 0; }
 
-@media (min-width: 769px) {
-  .turinys .pradinis h1 { font-size: clamp(56px, 9vw, 125px); letter-spacing: clamp(3px, 0.6vw, 8px); }
-  .turinys .pradinis h2 { font-size: clamp(28px, 3.6vw, 50px); letter-spacing: clamp(3px, 0.6vw, 8px); }
-  .kontaktai-turinys img { align-self: end; }
-}
-
 .el-pastas { display: block; font-family: var(--font-secondary); font-size: clamp(16px, 2.5vw, 24px); letter-spacing: 2px; color: var(--text-color-secondary); text-decoration: none; margin: 24px 0 34px; word-break: break-all; transition: color .3s ease; }
 .el-pastas:hover { color: var(--text-color-primary); }
 .kopijuoti { background: none; border: 1px solid var(--border-color); color: var(--text-color-primary); padding: 6px 16px; font-size: 13px; cursor: pointer; }
@@ -335,7 +329,7 @@ html { scroll-behavior: smooth; }
   .turinys .ivadas { font-size: 14px; letter-spacing: 2px; padding: 0 0 0 2px; text-align: center; }
   .turinys .pradinis { padding: 70px 6% 0; text-align: center; }
   .turinys .pradinis .cta { margin-right: 0; }
-  .turinys .sekcija h2 { text-align: right; font-size: 26px; letter-spacing: 3px; }
+  .turinys .sekcija h2 { text-align: left; font-size: 26px; letter-spacing: 3px; }
   .sekcija-tekstas { text-align: left; }
   .sekcijos a { padding: 8px 16px; }
   .cta, .kopijuoti { padding: 12px 22px; }
@@ -352,4 +346,12 @@ html { scroll-behavior: smooth; }
   .kontaktai { margin-left: 0; }
   .turinys .kontaktai .api { justify-content: flex-start; margin-left: 16px; }
   .kontaktai-turinys img { width: 50%; max-width: 190px; height: auto; margin-left: 16px; }
+}
+
+html, body { overflow-x: hidden; }
+
+@media (min-width: 769px) {
+  .turinys .pradinis h1 { font-size: clamp(44px, 8vw, 125px); letter-spacing: clamp(2px, 0.5vw, 8px); }
+  .turinys .pradinis h2 { font-size: clamp(24px, 3.4vw, 50px); letter-spacing: clamp(2px, 0.5vw, 8px); }
+  .turinys .pradinis .ivadas { font-size: clamp(12px, 1.4vw, 16px); letter-spacing: clamp(2px, 0.3vw, 3px); }
 }
