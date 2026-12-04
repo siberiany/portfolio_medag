@@ -335,14 +335,17 @@ html { scroll-behavior: smooth; }
   .turinys .ivadas { font-size: 14px; letter-spacing: 2px; padding: 0 0 0 2px; text-align: center; }
   .turinys .pradinis { padding: 70px 6% 0; text-align: center; }
   .turinys .pradinis .cta { margin-right: 0; }
-  .turinys .sekcija h2 { font-size: 26px; }
+  .turinys .sekcija h2 { text-align: right; font-size: 26px; letter-spacing: 3px; }
+  .sekcija-tekstas { text-align: right; }
   .sekcijos a { padding: 8px 16px; }
   .cta, .kopijuoti { padding: 12px 22px; }
   .frame, .design-grid img { max-width: 100%; }
-  .darbai, .kontaktai { padding: 0 6% 60px; }
+  .kontaktai { padding: 0 6% 60px; }
+  .darbai { padding-top: 40px; }
   .ads-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; overflow: visible; padding-bottom: 8px; }
   .ads-grid figcaption { font-size: 12px; padding-top: 8px; }
-  .design-grid { column-count: 2; column-width: auto; column-gap: 12px; }
+  .design-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; align-items: center; }
+  .design-grid figure { margin: 0; }
   .video-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
   .kalba { color: #333; border-color: #333; margin: 0; }
   .apie-cta { margin: 16px 0 0; }
