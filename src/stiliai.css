@@ -366,3 +366,6 @@ html, body { overflow-x: hidden; }
   .turinys .pradinis h2 { font-size: clamp(24px, 3.4vw, 50px); letter-spacing: clamp(2px, 0.5vw, 8px); }
   .turinys .pradinis .ivadas { font-size: clamp(12px, 1.4vw, 16px); letter-spacing: clamp(2px, 0.3vw, 3px); }
 }
+
+body { background-image: none; background-color: #242923; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: url('images/bg.jpg') center / cover no-repeat; }
