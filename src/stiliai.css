@@ -326,10 +326,10 @@ html { scroll-behavior: smooth; }
   body { overflow-x: hidden; }
   .turinys h1 { font-size: clamp(30px, 9.6vw, 51px); letter-spacing: 3px; line-height: 1.1; padding: 0 0 0 3px; text-align: center; }
   .turinys h2 { font-size: clamp(20px, 6vw, 30px); letter-spacing: 3px; line-height: 1.2; padding: 0 0 0 3px; text-align: center; }
-  .turinys h2.api { padding-top: 100px; }
-.turinys .darbai h2.api, .turinys .kontaktai h2.api { padding-top: 130px; }
+  .turinys h2.api { padding-top: 70px; }
+  .turinys .darbai h2.api, .turinys .kontaktai h2.api { padding-top: 130px; }
   .turinys .ivadas { font-size: 14px; letter-spacing: 2px; padding: 0 0 0 2px; text-align: center; }
-  .turinys .pradinis { padding: 90px 6% 0; text-align: center; }
+  .turinys .pradinis { padding: 130px 6% 0; text-align: center; }
   .turinys .pradinis .cta { margin-right: 0; }
   .turinys .sekcija h2 { text-align: left; font-size: 20px; letter-spacing: 3px; }
   .sekcija-tekstas { text-align: left; }
@@ -350,7 +350,7 @@ html { scroll-behavior: smooth; }
   .turinys .kontaktai h2.api { order: 1; justify-content: center; margin: 0; }
   .kontaktai p { order: 2; margin: 0; max-width: 100%; }
   .kontaktai-turinys img { order: 3; width: 55%; max-width: 200px; height: auto; margin: 6px 0; }
-  .el-pastas { order: 4; margin: 0; font-size: 16px; letter-spacing: 1px; }
+  .el-pastas { order: 4; margin: 0; font-size: 14px; letter-spacing: 1px; }
   .kopijuoti { order: 5; }
   .nuorodos { order: 6; justify-content: center; margin: 10px 0 0; }
 }
