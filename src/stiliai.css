@@ -327,17 +327,17 @@ html { scroll-behavior: smooth; }
 
 @media (max-width: 768px) {
   body { overflow-x: hidden; }
-  .turinys h1 { font-size: clamp(48px, 15vw, 80px); letter-spacing: 3px; line-height: 1.1; padding: 0; }
-  .turinys h2 { font-size: clamp(24px, 7vw, 36px); letter-spacing: 3px; padding-right: 0; line-height: 1.2; }
-  .turinys .ivadas { font-size: 14px; letter-spacing: 2px; padding-right: 0; }
-  .turinys .pradinis { padding: 70px 6% 0; text-align: left; }
+  .turinys h1 { font-size: clamp(38px, 12vw, 64px); letter-spacing: 3px; line-height: 1.1; padding: 0 0 0 3px; text-align: center; }
+  .turinys h2 { font-size: clamp(20px, 6vw, 30px); letter-spacing: 3px; line-height: 1.2; padding: 0 0 0 3px; text-align: center; }
+  .turinys .ivadas { font-size: 14px; letter-spacing: 2px; padding: 0 0 0 2px; text-align: center; }
+  .turinys .pradinis { padding: 70px 6% 0; text-align: center; }
   .turinys .pradinis .cta { margin-right: 0; }
   .turinys .sekcija h2 { font-size: 26px; }
   .sekcijos a { padding: 8px 16px; }
   .cta, .kopijuoti { padding: 12px 22px; }
   .frame, .design-grid img { max-width: 100%; }
   .darbai, .kontaktai { padding: 0 6% 60px; }
-  .ads-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding-bottom: 8px; }
+  .ads-grid { grid-template-columns: repeat(3, 1fr); gap: 14px; padding-bottom: 8px; }
   .ads-grid > * { flex: 0 0 70%; scroll-snap-align: center; }
   .design-grid { column-count: 2; column-width: auto; column-gap: 12px; }
   .video-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
