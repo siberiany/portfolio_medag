@@ -29,7 +29,7 @@ export const T = {
   },
   lt: {
     nav: { main: "Pradžia.", work: "Darbai.", about: "Apie mane.", contact: "Kontaktai." },
-      hero: { greeting: "Sveiki", title: "į mano meno soda", tags: ["Performance kūrėja", "Marketingas"], cta: "Mano darbai" },
+      hero: { greeting: "Sveiki", title: "į mano meno sodą", tags: ["Performance kūrėja", "Marketingas"], cta: "Mano darbai" },
     about: {
       title: "Apie mane",
       p: [
